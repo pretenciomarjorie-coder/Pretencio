@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Personal Data Sheet</title>
+
+<style>
+* { box-sizing: border-box; }
+
+@page {
+    size: A4 portrait;
+    margin: 7mm;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000;
+    font-size: 6px;
+    margin: 0;
+    background: white;
+}
+
+.sheet {
+    width: 196mm;
+    margin: auto;
+    border: 1px solid #333;
+    padding: 1.5mm;
+}
+
+.top-note {
+    font-size: 5px;
+    line-height: 1.3;
+}
+
+h1 {
+    text-align: center;
+    font-size: 15px;
+    margin: 1mm 0 2mm;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+    margin: 0;
+}
+
+td, th {
+    border: 1px solid #555;
+    padding: 1px 2px;
+    height: 4.5mm;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}
+
+th {
+    text-align: center;
+    font-size: 5px;
+}
+
+.label {
+    background: #e5e5e5;
+    font-weight: bold;
+}
+
+.section {
+    background: #c9c9c9;
+    font-weight: bold;
+    font-size: 7px;
+    padding: 2px 3px;
+    border: 1px solid #444;
+}
+
+input, textarea, select {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 10px;
+    border: 0;
+    outline: none;
+    background: transparent;
+    font-family: Arial, sans-serif;
+    font-size: 7px;
+    padding: 0;
+}
+
+textarea {
+    resize: none;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    min-height: 0;
+    vertical-align: middle;
+}
+
+.small {
+    font-size: 5px;
+}
+
+.red {
+    color: red;
+    text-align: center;
+    font-size: 5px;
+}
+
+.center {
+    text-align: center;
+}
+
+.tall td {
+    height: 7mm;
+}
+
+.footer td {
+    height: 7mm;
+}
+
+.buttons {
+    text-align: center;
+    padding: 10px;
+}
+
+button {
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+@media print {
+    .buttons { display: none; }
+    .sheet { width: 100%; border: 1px solid #333; }
+}
+</style>
+</head>
+
+<body>
+<div style="text-align: right; margin: 10px 0;">
+    <a href="index.html"
+       style="display: inline-block;
+              padding: 10px 18px;
+              font-family: 'Times New Roman', serif;
+              font-size: 15px;
+              font-weight: bold;
+              background-color: #800080;
+              color: #ffffff;
+              text-decoration: none;
+              border-radius: 5px;">
+        Back to Home
+    </a>
+</div>
+<div class="sheet">
+
+<div class="top-note">
+<b>C.S. Form No. 212</b><br>
+Revised 2017
+</div>
+
+<h1>PERSONAL DATA SHEET</h1>
+
+<div class="top-note">
+<b>WARNING:</b> Any misrepresentation made in the Personal Data Sheet and the Work Experience Sheet shall cause the filing of administrative/criminal case/s against the person concerned.<br>
+<b>READ THE ATTACHED GUIDE TO FILLING OUT THE PERSONAL DATA SHEET (PDS) BEFORE ACCOMPLISHING THE PDS FORM.</b>
+</div>
+
+<table>
+<tr>
+<td colspan="4" class="label">
+Print legibly. Tick appropriate boxes and use separate sheet if necessary. Indicate N/A if not applicable.
+</td>
+<td class="label center">1. CS ID No.</td>
+<td><input></td>
+</tr>
+</table>
+
+<div class="section">I. PERSONAL INFORMATION</div>
+
+<table>
+<colgroup>
+<col style="width:18%">
+<col style="width:23%">
+<col style="width:18%">
+<col style="width:21%">
+<col style="width:20%">
+</colgroup>
+
+<tr>
+<td class="label">2. SURNAME</td>
+<td colspan="4"><input></td>
+</tr>
+<tr>
+<td class="label">FIRST NAME</td>
+<td colspan="2"><input></td>
+<td class="label">NAME EXTENSION (JR., SR.)</td>
+<td><input></td>
+</tr>
+<tr>
+<td class="label">MIDDLE NAME</td>
+<td colspan="4"><input></td>
+</tr>
+<tr>
+<td class="label">3. DATE OF BIRTH<br>(mm/dd/yyyy)</td>
+<td><input type="date"></td>
+<td class="label">4. PLACE OF BIRTH</td>
+<td colspan="2"><input></td>
+</tr>
+<tr>
+<td class="label">5. SEX</td>
+<td>
+<label><input type="radio" name="sex"> Male</label>
+<label><input type="radio" name="sex"> Female</label>
+</td>
+<td class="label">6. CIVIL STATUS</td>
+<td colspan="2">
+<label><input type="radio" name="civil"> Single</label>
+<label><input type="radio" name="civil"> Married</label>
+<label><input type="radio" name="civil"> Widowed</label>
+<label><input type="radio" name="civil"> Other</label>
+</td>
+</tr>
+<tr>
+<td class="label">7. HEIGHT (m)</td>
+<td><input></td>
+<td class="label">8. WEIGHT (kg)</td>
+<td colspan="2"><input></td>
+</tr>
+<tr>
+<td class="label">9. BLOOD TYPE</td>
+<td><input></td>
+<td class="label">10. GSIS ID NO.</td>
+<td colspan="2"><input></td>
+</tr>
+<tr>
+<td class="label">11. PAG-IBIG ID NO.</td>
+<td><input></td>
+<td class="label">12. PHILHEALTH NO.</td>
+<td colspan="2"><input></td>
+</tr>
+<tr>
+<td class="label">13. SSS NO.</td>
+<td><input></td>
+<td class="label">14. TIN NO.</td>
+<td colspan="2"><input></td>
+</tr>
+<tr>
+<td class="label">15. AGENCY EMPLOYEE NO.</td>
+<td><input></td>
+<td class="label">16. CITIZENSHIP</td>
+<td colspan="2"><input></td>
+</tr>
+<tr>
+<td class="label" rowspan="2">17. RESIDENTIAL ADDRESS</td>
+<td colspan="2"><input placeholder="House/Block/Lot No., Street"></td>
+<td><input placeholder="Subdivision/Village"></td>
+<td><input placeholder="Barangay"></td>
+</tr>
+<tr>
+<td><input placeholder="City/Municipality"></td>
+<td><input placeholder="Province"></td>
+<td class="label">ZIP CODE</td>
+<td><input></td>
+</tr>
+<tr>
+<td class="label" rowspan="2">18. PERMANENT ADDRESS</td>
+<td colspan="2"><input placeholder="House/Block/Lot No., Street"></td>
+<td><input placeholder="Subdivision/Village"></td>
+<td><input placeholder="Barangay"></td>
+</tr>
+<tr>
+<td><input placeholder="City/Municipality"></td>
+<td><input placeholder="Province"></td>
+<td class="label">ZIP CODE</td>
+<td><input></td>
+</tr>
+<tr>
+<td class="label">19. TELEPHONE NO.</td>
+<td><input></td>
+<td class="label">20. MOBILE NO.</td>
+<td colspan="2"><input></td>
+</tr>
+<tr>
+<td class="label">21. E-MAIL ADDRESS</td>
+<td colspan="4"><input type="email"></td>
+</tr>
+</table>
+
+<div class="section">II. FAMILY BACKGROUND</div>
+
+<table>
+<tr>
+<td class="label" style="width:21%">22. SPOUSE'S SURNAME</td>
+<td style="width:29%"><input></td>
+<td class="label" style="width:21%">FIRST NAME</td>
+<td style="width:29%"><input></td>
+</tr>
+<tr>
+<td class="label">MIDDLE NAME</td>
+<td><input></td>
+<td class="label">NAME EXTENSION</td>
+<td><input></td>
+</tr>
+<tr>
+<td class="label">OCCUPATION</td>
+<td><input></td>
+<td class="label">EMPLOYER/BUSINESS NAME</td>
+<td><input></td>
+</tr>
+<tr>
+<td class="label">BUSINESS ADDRESS</td>
+<td><input></td>
+<td class="label">TELEPHONE NO.</td>
+<td><input></td>
+</tr>
+<tr>
+<td class="label">23. FATHER'S SURNAME</td>
+<td><input></td>
+<td class="label">FIRST NAME</td>
+<td><input></td>
+</tr>
+<tr>
+<td class="label">MIDDLE NAME</td>
+<td><input></td>
+<td class="label">NAME EXTENSION</td>
+<td><input></td>
+</tr>
+<tr>
+<td class="label">24. MOTHER'S MAIDEN NAME</td>
+<td><input></td>
+<td class="label">FIRST NAME</td>
+<td><input></td>
+</tr>
+<tr>
+<td class="label">MIDDLE NAME</td>
+<td colspan="3"><input></td>
+</tr>
+<tr>
+<td colspan="4" class="label">25. NAME OF CHILDREN (Write full name and list all)</td>
+</tr>
+<tr>
+<td colspan="3"><input placeholder="Full name of child"></td>
+<td><input type="date" aria-label="Child date of birth"></td>
+</tr>
+<tr>
+<td colspan="3"><input placeholder="Full name of child"></td>
+<td><input type="date" aria-label="Child date of birth"></td>
+</tr>
+<tr>
+<td colspan="3"><input placeholder="Full name of child"></td>
+<td><input type="date" aria-label="Child date of birth"></td>
+</tr>
+</table>
+
+<div class="section">III. EDUCATIONAL BACKGROUND</div>
+
+<table>
+<tr>
+<th style="width:15%">26. LEVEL</th>
+<th style="width:23%">NAME OF SCHOOL</th>
+<th style="width:20%">BASIC EDUCATION / DEGREE / COURSE</th>
+<th style="width:13%">PERIOD OF ATTENDANCE<br>FROM - TO</th>
+<th style="width:10%">HIGHEST LEVEL / UNITS EARNED</th>
+<th style="width:9%">YEAR GRADUATED</th>
+<th style="width:10%">SCHOLARSHIPS / HONORS</th>
+</tr>
+<tr>
+<td class="label">ELEMENTARY</td>
+<td><input></td><td><input></td><td><input></td>
+<td><input></td><td><input></td><td><input></td>
+</tr>
+<tr>
+<td class="label">SECONDARY</td>
+<td><input></td><td><input></td><td><input></td>
+<td><input></td><td><input></td><td><input></td>
+</tr>
+<tr>
+<td class="label">VOCATIONAL / TRADE COURSE</td>
+<td><input></td><td><input></td><td><input></td>
+<td><input></td><td><input></td><td><input></td>
+</tr>
+<tr>
+<td class="label">COLLEGE</td>
+<td><input></td><td><input></td><td><input></td>
+<td><input></td><td><input></td><td><input></td>
+</tr>
+<tr>
+<td class="label">GRADUATE STUDIES</td>
+<td><input></td><td><input></td><td><input></td>
+<td><input></td><td><input></td><td><input></td>
+</tr>
+</table>
+
+<div class="section">IV. CIVIL SERVICE ELIGIBILITY</div>
+
+<table>
+<tr>
+<th style="width:25%">27. CAREER SERVICE / RA 1080 / BOARD / BAR UNDER SPECIAL LAWS / CES / CSEE</th>
+<th style="width:10%">RATING</th>
+<th style="width:16%">DATE OF EXAMINATION</th>
+<th style="width:19%">PLACE OF EXAMINATION</th>
+<th style="width:15%">LICENSE NUMBER</th>
+<th style="width:15%">DATE OF VALIDITY</th>
+</tr>
+<tr>
+<td><input></td><td><input></td><td><input></td>
+<td><input></td><td><input></td><td><input></td>
+</tr>
+<tr>
+<td><input></td><td><input></td><td><input></td>
+<td><input></td><td><input></td><td><input></td>
+</tr>
+</table>
+
+<div class="section">V. WORK EXPERIENCE (Include private employment. Start from your current work)</div>
+
+<table>
+<tr>
+<th style="width:16%">28. INCLUSIVE DATES<br>FROM - TO</th>
+<th style="width:20%">POSITION TITLE</th>
+<th style="width:22%">DEPARTMENT / AGENCY / OFFICE / COMPANY</th>
+<th style="width:12%">MONTHLY SALARY</th>
+<th style="width:10%">SALARY / JOB / PAY GRADE</th>
+<th style="width:10%">STATUS OF APPOINTMENT</th>
+<th style="width:10%">GOV'T SERVICE<br>(Y/N)</th>
+</tr>
+<tr>
+<td><input></td><td><input></td><td><input></td>
+<td><input></td><td><input></td><td><input></td><td><input></td>
+</tr>
+<tr>
+<td><input></td><td><input></td><td><input></td>
+<td><input></td><td><input></td><td><input></td><td><input></td>
+</tr>
+<tr>
+<td><input></td><td><input></td><td><input></td>
+<td><input></td><td><input></td><td><input></td><td><input></td>
+</tr>
+</table>
+
+<div class="section">VI. VOLUNTARY WORK OR INVOLVEMENT IN CIVIC / NON-GOVERNMENT / PEOPLE / VOLUNTEER ORGANIZATIONS</div>
+
+<table>
+<tr>
+<th style="width:35%">29. NAME AND ADDRESS OF ORGANIZATION</th>
+<th style="width:25%">INCLUSIVE DATES<br>FROM - TO</th>
+<th style="width:15%">NUMBER OF HOURS</th>
+<th style="width:25%">POSITION / NATURE OF WORK</th>
+</tr>
+<tr>
+<td><input></td><td><input></td><td><input></td><td><input></td>
+</tr>
+<tr>
+<td><input></td><td><input></td><td><input></td><td><input></td>
+</tr>
+</table>
+
+<div class="section">VII. LEARNING AND DEVELOPMENT (L&D) INTERVENTIONS / TRAINING PROGRAMS ATTENDED</div>
+
+<table>
+<tr>
+<th style="width:35%">30. TITLE OF LEARNING AND DEVELOPMENT INTERVENTIONS / TRAINING PROGRAMS</th>
+<th style="width:25%">INCLUSIVE DATES<br>FROM - TO</th>
+<th style="width:12%">NUMBER OF HOURS</th>
+<th style="width:28%">TYPE OF L&D<br>(Managerial / Supervisory / Technical, etc.)</th>
+</tr>
+<tr>
+<td><input></td><td><input></td><td><input></td><td><input></td>
+</tr>
+<tr>
+<td><input></td><td><input></td><td><input></td><td><input></td>
+</tr>
+</table>
+
+<div class="section">VIII. OTHER INFORMATION</div>
+
+<table>
+<tr>
+<th style="width:33%">31. SPECIAL SKILLS AND HOBBIES</th>
+<th style="width:33%">32. NON-ACADEMIC DISTINCTIONS / RECOGNITION</th>
+<th style="width:34%">33. MEMBERSHIP IN ASSOCIATION / ORGANIZATION</th>
+</tr>
+<tr class="tall">
+<td><textarea></textarea></td>
+<td><textarea></textarea></td>
+<td><textarea></textarea></td>
+</tr>
+<tr class="tall">
+<td><textarea></textarea></td>
+<td><textarea></textarea></td>
+<td><textarea></textarea></td>
+</tr>
+</table>
+
+<div class="section">IX. REFERENCES</div>
+
+<table>
+<tr>
+<th style="width:30%">34. NAME</th>
+<th style="width:40%">ADDRESS</th>
+<th style="width:30%">TELEPHONE NO.</th>
+</tr>
+<tr>
+<td><input></td><td><input></td><td><input></td>
+</tr>
+<tr>
+<td><input></td><td><input></td><td><input></td>
+</tr>
+</table>
+
+<table class="footer">
+<tr>
+<td style="width:18%" class="center"><b>SIGNATURE</b></td>
+<td style="width:48%">
+<div class="red">I declare under oath that I have personally accomplished this document.</div>
+<input aria-label="Signature">
+</td>
+<td style="width:12%" class="center"><b>DATE</b></td>
+<td style="width:22%"><input type="date"></td>
+</tr>
+</table>
+
+</body>
+</html>

@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercise 9 - My Personal Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Times New Roman', Times, serif, sans-serif;
+            background-color: #f5f0ff;
+            color: #333;
+        }
+
+        
+        header {
+            background-color: #8e7cc3;
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 16px;
+        }
+
+        
+        nav {
+            background-color: #4b3b70;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e6d9ff;
+        }
+
+        
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 25px;
+        }
+
+        .main-content {
+            flex: 3;
+        }
+
+        .sidebar {
+            flex: 1;
+            background-color: #e5dcf7;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        
+        .section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .section h2 {
+            color: #7054a3;
+        }
+
+        
+        .cards {
+            display: flex;
+            gap: 15px;
+        }
+
+        .card {
+            background-color: #eee7fa;
+            padding: 20px;
+            flex: 1;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            color: #634b91;
+        }
+
+        
+        .sidebar h2 {
+            color: #634b91;
+        }
+
+        .sidebar ul {
+            padding-left: 20px;
+            line-height: 2;
+        }
+
+        
+        footer {
+            background-color: #4b3b70;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        
+        @media screen and (max-width: 700px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .cards {
+                flex-direction: column;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    
+    <header>
+        <h1>Welcome to My Website</h1>
+    </header>
+
+    
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    
+    <div class="container">
+
+        
+        <div class="main-content">
+
+            <div class="section" id="home">
+                <h2>Home</h2>
+                <p>
+                    Hello! Welcome to my personal website.
+                    This website is created as part of my Exercise 9
+                    in HTML and CSS. It demonstrates how to organize
+                    different sections of a webpage.
+                </p>
+            </div>
+
+            <div class="section" id="about">
+                <h2>About Me</h2>
+                <p>
+                    I am a college student who enjoys learning new
+                    things, improving my skills, and exploring
+                    technology. Through this activity, I can practice
+                    creating and designing a simple website.
+                </p>
+            </div>
+
+            <div class="section" id="contact">
+                <h2>Contact Me</h2>
+                <p>Email: pretenciomarjorie@gmail.com</p>
+                <p>Facebook: Marjorie Pretencio</p>
+            </div>
+
+
+
+        </div>
+
+        
+        <div class="sidebar">
+            <h2>Quick Information</h2>
+            <p><b>Name:</b> Marjorie R. Pretencio</p>
+            <p><b>Course:</b> BS Office Administration</p>
+            <p><b>Subject:</b> Web Design</p>
+
+            <hr>
+
+            <h2>Quick Links</h2>
+            <ul>
+                <li><a href="https://www.facebook.com/marjorie.pretencio/videos/2152086948681940/?idorvanity=161438246915707&mibextid=rS40aB7S9Ucbxw6v">Exercise 1- Video Introduction</a></li>
+                <li><a href="Exercise 2.html">Chapter 1- Introduction</a></li>
+                <li><a href="Exercise 3.html">Text Formatting</a></li>
+                <li><a href="Exercise 4.html">List, Links, Image, Video, and Audio</a></li>
+                <li><a href="Exercise 5.html">My Daily Personal Schedule</a></li>
+                <li><a href="Exercise 6.html">HTML Forms</a></li>
+                <li><a href="Midterm MCO">Portfolio in Web Design</a></li>
+                <li><a href="Exercise 7.html">CSS Colors</a></li>
+                <li><a href="Exercise 8.html">CSS Texts</a></li>
+                <li><a href="Exercise 9.html">Website Layout</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    
+    <footer>
+        <p>© 2026 My Personal Website</p>
+        <p>Created by: Your Name | Exercise 9</p>
+    </footer>
+
+</body>
+</html>
